@@ -12,4 +12,4 @@ export default function decorate(block) {
   });
 
   link?.classList.add('cta__button');
-}
+} 
