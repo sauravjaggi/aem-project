@@ -1,0 +1,45 @@
+
+.accordion {
+  max-width: 900px;
+  margin: 32px auto;
+}
+
+.accordion .accordion__item {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.accordion .accordion__question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.accordion .accordion__question::-webkit-details-marker {
+  display: none;
+}
+
+.accordion .accordion__question::after {
+  content: '+';
+  font-size: 24px;
+}
+
+.accordion details[open] > summary::after {
+  content: '−';
+}
+
+.accordion .accordion__answer {
+  padding: 0 20px 20px;
+  line-height: 1.6;
+}
+
+.accordion .accordion__question:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 4px;
+}
